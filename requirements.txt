@@ -1,0 +1,6 @@
+jupyterlab~=4.4.0
+pandas~=2.3.0
+scikit-learn~=1.5.0
+plotly~=6.3.0
+streamlit~=1.50.0
+shap~=0.49.0
